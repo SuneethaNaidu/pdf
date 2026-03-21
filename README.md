@@ -98,13 +98,6 @@ CodeHive provides a **free, unlimited, and AI-powered alternative** with all ess
 5. Download processed file
 
 ---
-
-## 🏗️ System Architecture
-
-(Add your flowchart image here)
-
----
-
 ## 🚀 How to Run Locally
 
 ```bash
@@ -113,13 +106,6 @@ cd pdf
 pip install -r requirements.txt
 streamlit run app.py
 ```
-
----
-
-## 📸 Screenshots
-
-(Add UI screenshots here for better presentation)
-
 ---
 
 ## 🌍 Where It Can Be Used
